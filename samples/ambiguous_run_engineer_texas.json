@@ -1,0 +1,65 @@
+{
+  "role": "Senior Backend Software Engineer",
+  "location": "Austin, TX, US",
+  "summary": "Austin’s market for Senior Backend Software Engineers shows solid demand with 39 active postings and a competitive median salary of $167k. Top employers like Coinbase and Oracle intensify competition, while AI, cloud, and Python skills dominate candidate profiles. Positioning the role around innovation, AI, and hybrid flexibility can help attract top talent.",
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "Strong demand with 39 active postings but multiple top tech firms (e.g., Coinbase, Oracle) competing for talent, making hiring competitive.",
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "There are 39 deduplicated Senior Backend Software Engineer postings in Austin, indicating solid market demand.",
+      "confidence": "Medium",
+      "supporting_postings_count": 39
+    },
+    {
+      "category": "Compensation",
+      "finding": "Median annual salary is $167,445 (25.6% disclosure rate), with the interquartile range $128,098–$178,338.",
+      "confidence": "Medium",
+      "supporting_postings_count": 39
+    },
+    {
+      "category": "Skills",
+      "finding": "Python appears in 10 postings (25.6% share), making it the most common skill among candidates.",
+      "confidence": "Medium",
+      "supporting_postings_count": 10
+    },
+    {
+      "category": "Competition & Positioning",
+      "finding": "Coinbase and Oracle each post 7 openings, signaling intense competition from leading tech employers.",
+      "confidence": "Medium",
+      "supporting_postings_count": 7
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Senior Backend Software Engineer",
+    "alternative_titles": [
+      "Backend Engineer – AI",
+      "Senior Software Engineer – Cloud"
+    ],
+    "recommended_salary_band": "$128,098 – $178,338 annual (based on 25th–75th percentile)",
+    "top_skills_to_lead_with": [
+      "Python",
+      "Cloud",
+      "Go",
+      "AI",
+      "SQL"
+    ],
+    "ad_positioning_angle": "Emphasize AI and cloud expertise, innovation focus, and hybrid flexibility to stand out against competitors like Coinbase and Oracle."
+  },
+  "run_notes": {
+    "clarifying_questions_asked": [
+      "Which specific engineering discipline are you hiring for (e.g., Mechanical, Software, Electrical)?",
+      "Do you have a particular city or metro area in Texas you’d like to target?",
+      "Is the role remote, onsite, or hybrid, and if remote, which country or region should be considered?"
+    ],
+    "user_answers": "Senior Backend Software Engineer, hybrid in Austin, TX",
+    "raw_postings_fetched": 46,
+    "deduplicated_postings_analyzed": 39,
+    "search_attempts": 2,
+    "broadening_applied": true,
+    "assumptions_and_caveats": [
+      "Compensation insight relies on a 25.6% salary disclosure rate, which is below the 30% threshold for high confidence.",
+      "Broadening was applied to capture additional relevant postings, which may slightly dilute role specificity."
+    ]
+  }
+}

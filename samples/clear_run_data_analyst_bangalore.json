@@ -1,0 +1,61 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "Bangalore’s Data Analyst market is vibrant, with 93 active postings and rapid recent activity, driven by a mix of financial and tech employers. Salary data is scarce, but disclosed figures suggest a median of ₹1.45 M annually. Core technical skills revolve around SQL, Python and Excel, while competition is high among top firms.",
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "Strong demand with 93 active postings and many top employers competing, but salary transparency is low, making talent competition tight.",
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "The Bangalore market shows robust demand for Data Analysts, with 93 deduplicated postings overall and 71 posted in the last 7 days.",
+      "confidence": "High",
+      "supporting_postings_count": 93
+    },
+    {
+      "category": "Compensation",
+      "finding": "Only 5 of 93 postings (5.4%) disclose salary; the disclosed median annual pay is ₹1,450,000, ranging from ₹1,250,000 (25th percentile) to ₹1,850,000 (75th percentile).",
+      "confidence": "Low",
+      "supporting_postings_count": 5
+    },
+    {
+      "category": "Skills",
+      "finding": "SQL is the most frequently required skill, appearing in 13 of the 93 postings (14%).",
+      "confidence": "Low",
+      "supporting_postings_count": 13
+    },
+    {
+      "category": "Competition & Positioning",
+      "finding": "Top hiring employers such as Natwest Group (6 postings), Amazon (5 postings) and Schneider Electric (3 postings) together account for 14 of the 93 postings, indicating a competitive landscape among both financial and tech firms.",
+      "confidence": "Low",
+      "supporting_postings_count": 14
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "alternative_titles": [
+      "Business Data Analyst",
+      "Data Insights Analyst",
+      "Analytics Specialist"
+    ],
+    "recommended_salary_band": "₹1.25 M – ₹1.85 M annual (based on disclosed median and quartiles; disclose range to attract candidates given low overall salary transparency).",
+    "top_skills_to_lead_with": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Git"
+    ],
+    "ad_positioning_angle": "Highlight opportunities to work with leading global firms on cutting‑edge data pipelines and emphasize flexible work options, as remote/hybrid roles are scarce."
+  },
+  "run_notes": {
+    "clarifying_questions_asked": [],
+    "user_answers": "None (request was clear on intake).",
+    "raw_postings_fetched": 100,
+    "deduplicated_postings_analyzed": 93,
+    "search_attempts": 1,
+    "broadening_applied": false,
+    "assumptions_and_caveats": [
+      "Salary insight is limited due to only 5 postings disclosing pay.",
+      "Skill frequency counts are low, leading to Low confidence."
+    ]
+  }
+}

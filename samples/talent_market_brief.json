@@ -1,0 +1,60 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "The Bangalore market shows strong demand for Data Analysts, with 95 active postings and a rapid influx of new jobs. Salary transparency is limited, but disclosed offers cluster around INR 1.45 M annually. Employers prioritize SQL, Power BI, and Python, and competition is fragmented, with Natwest Group posting the most roles.",
+  "hiring_outlook": "Favourable",
+  "hiring_outlook_reason": "High posting volume (95) indicates strong demand for Data Analysts in Bangalore.",
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "There are 95 deduplicated Data Analyst postings in Bangalore, with 65 posted in the last 7 days, showing robust demand.",
+      "confidence": "High",
+      "supporting_postings_count": 95
+    },
+    {
+      "category": "Compensation",
+      "finding": "Only 5.3% of postings disclose salary; the median disclosed annual pay is INR 1,450,000.",
+      "confidence": "Low",
+      "supporting_postings_count": 5
+    },
+    {
+      "category": "Skills",
+      "finding": "SQL is required in 22 postings (23.2% share), making it the most common skill for Data Analyst roles.",
+      "confidence": "Medium",
+      "supporting_postings_count": 22
+    },
+    {
+      "category": "Competition & Positioning",
+      "finding": "Natwest Group leads hiring with 6 postings, followed by Amazon with 5 postings.",
+      "confidence": "Low",
+      "supporting_postings_count": 6
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Data Analyst",
+    "alternative_titles": [
+      "Business Data Analyst",
+      "Analytics Analyst",
+      "Data Insights Analyst"
+    ],
+    "recommended_salary_band": "INR 1.3 M – 1.6 M annual (based on median INR 1.45 M from limited disclosures)",
+    "top_skills_to_lead_with": [
+      "SQL",
+      "Power BI",
+      "Python"
+    ],
+    "ad_positioning_angle": "Emphasize expertise in SQL and modern analytics tools (Power BI, Python) and highlight a transparent, market‑aligned salary range to stand out in a market with low pay disclosure."
+  },
+  "run_notes": {
+    "clarifying_questions_asked": [],
+    "user_answers": "None (request was clear on intake).",
+    "raw_postings_fetched": 100,
+    "deduplicated_postings_analyzed": 95,
+    "search_attempts": 1,
+    "broadening_applied": false,
+    "assumptions_and_caveats": [
+      "Compensation insight confidence is low due to only 5.3% salary disclosure.",
+      "Competition insight is based on the single employer with the highest posting count."
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "role": "AI/ML engineer",
+  "location": "India",
+  "summary": "India’s AI/ML engineer market for fresh graduates is vibrant, with 94 active postings and strong demand for Python‑centric skill sets. Salary transparency is low, but disclosed data suggests a median annual pay of INR 2 million. Competition is moderate, led by firms like Jobgether and Amazon, so positioning around cutting‑edge Generative AI work and flexible arrangements can help attract top talent.",
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "A high volume of 94 fresh‑graduate AI/ML engineer postings indicates strong demand, making the market competitive for talent.",
+  "insights": [
+    {
+      "category": "Demand",
+      "finding": "There are 94 deduplicated AI/ML engineer postings across India, reflecting robust demand for fresh talent.",
+      "confidence": "High",
+      "supporting_postings_count": 94
+    },
+    {
+      "category": "Compensation",
+      "finding": "Only 5 of 94 postings disclose salary (5.3% disclosure); the disclosed median annual pay is INR 2,000,000, with a range of INR 1,450,000‑3,500,000.",
+      "confidence": "Low",
+      "supporting_postings_count": 5
+    },
+    {
+      "category": "Skills",
+      "finding": "Python appears in 46 postings (48.9% of jobs), making it the most common technical skill for AI/ML engineers in India.",
+      "confidence": "High",
+      "supporting_postings_count": 46
+    },
+    {
+      "category": "Competition & Positioning",
+      "finding": "The top three hiring firms—Jobgether (7), Amazon (6) and Capital One (4)—account for 17 of the 94 postings, indicating a moderately concentrated competitive landscape.",
+      "confidence": "Medium",
+      "supporting_postings_count": 17
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "AI/ML Engineer",
+    "alternative_titles": [
+      "Machine Learning Engineer",
+      "AI Engineer"
+    ],
+    "recommended_salary_band": "INR 1,450,000 – 3,500,000 annual (based on disclosed p25‑p75 range)",
+    "top_skills_to_lead_with": [
+      "Python",
+      "Machine Learning",
+      "AI",
+      "Generative AI",
+      "PyTorch",
+      "Data Science"
+    ],
+    "ad_positioning_angle": "Emphasize opportunities to work on Generative AI projects, remote or hybrid flexibility, and clear career development pathways to stand out in a competitive market."
+  },
+  "run_notes": {
+    "clarifying_questions_asked": [
+      "Which specific role are you interested in hiring for?",
+      "Which city, metro area, or country should the search target?",
+      "Do you have a preferred seniority level for this role?"
+    ],
+    "user_answers": "AI/ML engineer, all over India, for freshers",
+    "raw_postings_fetched": 100,
+    "deduplicated_postings_analyzed": 94,
+    "search_attempts": 1,
+    "broadening_applied": false,
+    "assumptions_and_caveats": [
+      "Salary insight is limited due to a 5.3% disclosure rate; guidance uses disclosed percentiles.",
+      "Skill frequencies are based on all 94 postings; work‑mode data is largely unspecified."
+    ]
+  }
+}
